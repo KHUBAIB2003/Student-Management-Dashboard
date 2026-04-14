@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Management Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🎓 Student Management Dashboard</h1>
+  </header>
+
+  <!-- Summary -->
+  <section class="summary">
+    <div class="card">Total Students <span id="total">0</span></div>
+    <div class="card">Active Students <span id="active">0</span></div>
+    <div class="card">Average GPA <span id="avgGpa">0.0</span></div>
+  </section>
+
+  <!-- Search + Filter -->
+  <section class="filters">
+    <input type="text" id="search" placeholder="🔍 Search by name or email...">
+    <select id="filterStatus">
+      <option value="">All Status</option>
+      <option value="Active">Active</option>
+      <option value="Inactive">Inactive</option>
+    </select>
+    <select id="filterDept">
+      <option value="">All Departments</option>
+      <option value="CS">CS</option>
+      <option value="Math">Math</option>
+      <option value="Physics">Physics</option>
+      <option value="Data science">DS</option>
+      <option value="Web deveploment">Web deveploment</option>
+      <option value="science">science</option>
+      <option value="Art">Art</option>
+    </select>
+  </section>
+
+  <!-- Add Student Form -->
+  <section class="form-section">
+    <h2>Add New Student</h2>
+    <form id="studentForm" class="form">
+      <input type="text" id="name" placeholder="Name" required>
+      <input type="email" id="email" placeholder="Email" required>
+      <input type="text" id="dept" placeholder="Department" required>
+      <input type="number" step="0.1" id="gpa" placeholder="GPA" required>
+      <select id="status">
+        <option value="Active">Active</option>
+        <option value="Inactive">Inactive</option>
+      </select>
+      <button type="submit" class="btn-primary">+ Add Student</button>
+    </form>
+  </section>
+
+  <!-- Student Table -->
+  <section>
+    <table id="studentTable">
+      <thead>
+        <tr>
+          <th>Name</th><th>Email</th><th>Department</th><th>GPA</th><th>Status</th><th>Actions</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
